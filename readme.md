@@ -7,7 +7,7 @@ git clone https://github.com/rucyxyz/yahoonews-archive.git
 cd yahoonews-archive
 ```
 
-## PCで起動（Windows）
+## PCで起動
 ```bash
 python -m venv venv
 venv\Scripts\activate
