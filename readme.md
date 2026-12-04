@@ -1,14 +1,11 @@
 # Yahoo News Archive
 Yahoo!ニュースのRSSを定期取得し、SQLiteに保存するアーカイブツール。検索・カテゴリ絞り込み・削除に対応。PWA対応。
 
-## セットアップ
-```bash
-git clone https://github.com/rucyxyz/yahoonews-archive.git
-cd yahoonews-archive
-```
-
 ## PCで起動
 ```bash
+cd /d %USERPROFILE%
+git clone https://github.com/rucyxyz/yahoonews-archive.git
+cd yahoonews-archive
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
