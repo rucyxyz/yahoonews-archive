@@ -1,4 +1,4 @@
-const CACHE = "news-archive-v4";
+const CACHE = "news-archive-v5";
 const ASSETS = ["/", "/index.html", "/manifest.json"];
 
 self.addEventListener("install", (e) => {
